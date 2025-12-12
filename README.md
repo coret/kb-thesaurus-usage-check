@@ -175,7 +175,7 @@ https://klek.si/vnr57b/datasets/default                       0
 https://lod.uba.uva.nl/UB-UVA/Beeldbank                       0
 https://lod.uba.uva.nl/UB-UVA/Audio                           0
 https://lod.uba.uva.nl/UB-UVA/Video                           0
-https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects            0
+https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects          0
 https://lod.uba.uva.nl/UB-UVA/Objects                         0
 https://lod.uba.uva.nl/UB-UVA/Music                           0
 https://lod.uba.uva.nl/UB-UVA/Maps                            0
@@ -188,7 +188,7 @@ https://klek.si/vnr57b/datasets/default                       0
 https://lod.uba.uva.nl/UB-UVA/Beeldbank                       0
 https://lod.uba.uva.nl/UB-UVA/Audio                           0
 https://lod.uba.uva.nl/UB-UVA/Video                           0
-https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects            0
+https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects          0
 https://lod.uba.uva.nl/UB-UVA/Objects                         0
 https://lod.uba.uva.nl/UB-UVA/Music                           0
 https://lod.uba.uva.nl/UB-UVA/Maps                            0
@@ -201,7 +201,7 @@ https://klek.si/vnr57b/datasets/default                       0
 https://lod.uba.uva.nl/UB-UVA/Beeldbank                       0
 https://lod.uba.uva.nl/UB-UVA/Audio                           0
 https://lod.uba.uva.nl/UB-UVA/Video                           0
-https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects            0
+https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects          0
 https://lod.uba.uva.nl/UB-UVA/Objects                         0
 https://lod.uba.uva.nl/UB-UVA/Music                           0
 https://lod.uba.uva.nl/UB-UVA/Maps                            0
@@ -213,7 +213,7 @@ https://klek.si/vnr57b/datasets/default                       0
 https://lod.uba.uva.nl/UB-UVA/Beeldbank                       0
 https://lod.uba.uva.nl/UB-UVA/Audio                           0
 https://lod.uba.uva.nl/UB-UVA/Video                           0
-https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects            0
+https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects          0
 https://lod.uba.uva.nl/UB-UVA/Objects                         0
 https://lod.uba.uva.nl/UB-UVA/Music                           0
 https://lod.uba.uva.nl/UB-UVA/Maps                            0
@@ -223,14 +223,14 @@ https://klek.si/vnr57b/datasets/default                       0
 https://lod.uba.uva.nl/UB-UVA/Beeldbank                       0
 https://lod.uba.uva.nl/UB-UVA/Audio                           0
 https://lod.uba.uva.nl/UB-UVA/Video                           0
-https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects            0
+https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects          0
 https://lod.uba.uva.nl/UB-UVA/Objects                         0
 https://lod.uba.uva.nl/UB-UVA/Music                           0
 https://lod.uba.uva.nl/UB-UVA/Maps                            0
 https://lod.uba.uva.nl/UB-UVA/Letters                         0
 https://lod.uba.uva.nl/UB-UVA/Images                          0
 https://lod.uba.uva.nl/UB-UVA/Video                           0
-https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects            0
+https://lod.uba.uva.nl/UB-UVA/Archaeological-Objects          0
 https://lod.uba.uva.nl/UB-UVA/Objects                         0
 https://lod.uba.uva.nl/UB-UVA/Music                           0
 https://lod.uba.uva.nl/UB-UVA/Maps                            0
@@ -253,23 +253,23 @@ http://data.bibliotheken.nl/id/dataset/stcn/genres            0
 http://data.bibliotheken.nl/id/dataset/kbcode                 0
 http://data.bibliotheken.nl/id/dataset/stcn/genres            0
 http://data.bibliotheken.nl/id/dataset/kbcode                 0
-http://data.bibliotheken.nl/id/dataset/stcn/locations            0
-http://data.bibliotheken.nl/id/dataset/stcn/persons            0
-http://data.bibliotheken.nl/id/dataset/stcn/printers            0
-http://data.bibliotheken.nl/id/dataset/stcn/locations            0
-http://data.bibliotheken.nl/id/dataset/stcn/persons            0
-http://data.bibliotheken.nl/id/dataset/stcn/printers            0
-http://data.bibliotheken.nl/id/dataset/stcn/subjects            0
-http://data.bibliotheken.nl/id/dataset/stcn/persons            0
-http://data.bibliotheken.nl/id/dataset/stcn/printers            0
-http://data.bibliotheken.nl/id/dataset/stcn/subjects            0
-http://data.bibliotheken.nl/id/dataset/stcn/subjects            0
+http://data.bibliotheken.nl/id/dataset/stcn/locations         0
+http://data.bibliotheken.nl/id/dataset/stcn/persons           0
+http://data.bibliotheken.nl/id/dataset/stcn/printers          0
+http://data.bibliotheken.nl/id/dataset/stcn/locations         0
+http://data.bibliotheken.nl/id/dataset/stcn/persons           0
+http://data.bibliotheken.nl/id/dataset/stcn/printers          0
+http://data.bibliotheken.nl/id/dataset/stcn/subjects          0
+http://data.bibliotheken.nl/id/dataset/stcn/persons           0
+http://data.bibliotheken.nl/id/dataset/stcn/printers          0
+http://data.bibliotheken.nl/id/dataset/stcn/subjects          0
+http://data.bibliotheken.nl/id/dataset/stcn/subjects          0
 http://data.bibliotheken.nl/id/dataset/stcn                   0
 https://lod.uba.uva.nl/CREATE/ECARTICO                        0
 https://lod.uba.uva.nl/CREATE/ONSTAGE                         0
 https://lod.uba.uva.nl/CREATE/ONSTAGE                         0
 https://dc4eu.nl/id/datasets/ran                              0
-https://omeka.netwerkdigitaalerfgoed.nl/api/items/43            0
+https://omeka.netwerkdigitaalerfgoed.nl/api/items/43          0
 https://onserfgoed.noorderstruun.nl/AtlantisPubliek/data/dataset/Museumfederatie+Frysl%c3%a2n+-+Boek            0
 https://digitaalerfgoed.poolparty.biz/PoolParty/wiki/term/id/cht            0
 https://studiezaal.nijmegen.nl/AtlantisPubliek/data/dataset/LOD+Beelddocumenten       149520
@@ -300,5 +300,5 @@ The main goal of the excercise was to find out if the Brinkman thesaurus is bein
 ## SPARQL Endpoints Used
 
 - **KB Production**: https://api.bibliotheken.nl/datasets/KB/Production/sparql
-- **NDE Dataset Register Knowledge Graph **: https://triplestore.netwerkdigitaalerfgoed.nl/sparql
+- **NDE Dataset Register Knowledge Graph**: https://triplestore.netwerkdigitaalerfgoed.nl/sparql
 - **NDE Dataset Register**: https://datasetregister.netwerkdigitaalerfgoed.nl/sparql
