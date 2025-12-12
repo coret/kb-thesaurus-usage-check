@@ -295,7 +295,7 @@ Total scheme references:                                    149523
 
 ## Conclusion
 
-The main goal of the excercise was to find out if the Brinkman thesaurus is being used. And yes, the Brinkman is used by the Regionaal Archief Nijmegen & Stichting RoMeO (Rotterdams Openbaar Vervoer Museum).
+The main goal of the excercise was to find out if the Brinkman thesaurus is being used. And yes, the Brinkman is used by the [Regionaal Archief Nijmegen](https://datasetregister.netwerkdigitaalerfgoed.nl/datasets/https://studiezaal.nijmegen.nl/AtlantisPubliek/data/dataset/LOD+Beelddocumenten) & [Stichting RoMeO](https://datasetregister.netwerkdigitaalerfgoed.nl/datasets/https://atlantislite.deventit.nl/AtlantisPubliek/data/dataset/RoMeO-ROVM-dataset-alle-objecten) (Rotterdams Openbaar Vervoer Museum).
 
 ## SPARQL Endpoints Used
 
